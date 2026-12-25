@@ -11,6 +11,29 @@ df["amount"] = pd.to_numeric(df["amount"], errors="coerce") #due to bad value am
 #print(df["amount"].sum())                 
 #print(df["amount"].max())                 
 #print(df.loc[df["amount"].idxmax()])      
-totals = df.groupby("category", as_index=False)["amount"].sum()
-print(totals)
-totals.to_csv("summary_pandas.csv", index=False)
+#totals = df.groupby("Row Labels", as_index=False)["amount"].sum()
+#print(totals)
+#totals.to_csv("summary_pandas.csv", index=False)
+#print(df[df["category"] == "Food"])
+#print(df[df["amount"] > 500])
+#print(df[(df["category"] == "Food") &(df["amount"]>300)])
+#print(df[(df["category"] == "Food") | (df["amount"] > 300)])
+#print(df[df["category"].isin([ "Books", "Health"])])
+#food=df[df["category"]=="Food"]
+#print(food.sort_values("amount",ascending=False))
+                                   #practise
+#How many rows are in the data?
+#print(len(df))
+# Show only the category and amount columns.
+#print(df['amount'],['category'])
+# Show all expenses above 500.
+#print(df[df["amount"]>500])
+# Show all Transport expenses.
+#print(df[(df["category"] == "Transport")])
+# Show expenses from 100 to 300 inclusive
+print(df[(df["amount"]>=100 )]&[(df['amount']<=300)])
+# Show the Food or Groceries rows.
+# Show the 5 biggest expenses.
+# Show the row with the smallest amount.
+# Add a column amount_with_tax equal to amount * 1.18, and print the first 5 rows.
+# How many rows have a missing amount?                
